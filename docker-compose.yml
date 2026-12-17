@@ -1,0 +1,15 @@
+services:
+  bot:
+    build: .
+    container_name: estudy-bot
+    env_file: .env
+    # Server qayta yuklansa yoki bot yiqilsa — avtomatik qayta ishga tushadi
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data   # baza (konteyner o'chsa ham saqlanadi)
+      - ./logs:/app/logs   # loglar
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

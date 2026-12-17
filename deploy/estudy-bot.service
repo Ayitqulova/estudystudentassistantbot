@@ -1,0 +1,18 @@
+# systemd xizmati (Docker'siz variant). O'rnatish README.md da.
+[Unit]
+Description=eStudy Student Assistant Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=estudy
+WorkingDirectory=/opt/estudy_student_assistant
+ExecStart=/opt/estudy_student_assistant/venv/bin/python main.py
+# Yiqilsa 10 soniyadan keyin qayta ishga tushadi
+Restart=always
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

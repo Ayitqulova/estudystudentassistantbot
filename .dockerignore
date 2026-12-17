@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+.venv-*/
+data/
+logs/
+legacy/
+project_dump.txt
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.idea/

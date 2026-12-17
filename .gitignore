@@ -1,0 +1,28 @@
+# Maxfiy sozlamalar
+.env
+
+# Virtual muhitlar
+venv/
+.venv/
+.venv-*/
+
+# Baza, zaxira nusxalar, loglar (talabalarning shifrlangan parollari bor!)
+data/
+*.db
+*.db-wal
+*.db-shm
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Vaqtinchalik va katta fayllar
+project_dump.txt
+
+# Muharrir va OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

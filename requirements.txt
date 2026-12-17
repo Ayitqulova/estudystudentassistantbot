@@ -1,0 +1,9 @@
+# Bot ishlatadigan kutubxonalar (versiyalar hozir ishlab turgan venv'dagidek qotirilgan)
+aiogram==3.31.0
+APScheduler==3.11.3
+aiosqlite==0.22.1
+httpx==0.28.1
+beautifulsoup4==4.15.0
+cryptography==50.0.2
+python-dotenv==1.2.3
+tzdata==2026.4
